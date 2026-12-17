@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "jam-stormchime-8d5ff343",
+  "title": "Stormchime",
+  "platform": "gbc",
+  "status": "development",
+  "supportedHardware": [
+    "Game Boy Color",
+    "ModRetro Chromatic"
+  ],
+  "changelog": "CHANGELOG.md",
+  "documents": [
+    "README.md",
+    "TESTING.md",
+    "STATUS.md"
+  ],
+  "builds": [
+    {
+      "rom": "dist/development/jam-stormchime-8d5ff343-a.gbc",
+      "sha256": "8d5ff3436dec9150c7e5c614673b44d751f36208a3d265cf060330ae05ef1d7b",
+      "version": "0.1.0",
+      "channel": "development",
+      "tests": "Verified matching GBDK builds and controller replays in PyBoy and the Cabinet core."
+    }
+  ],
+  "genre": [
+    "Arcade score attack"
+  ],
+  "description": "Bank two hailstones for a chain lightning fan. Catching a third cracks your bell.",
+  "controls": [
+    "Left / Right roll. Release A to move faster.",
+    "Hold A under blue hail. Dodge red spikes.",
+    "Tap B to zap overhead. Two charges hit a wide arc for triple damage.",
+    "Release A at full charge to deflect hail.",
+    "Start begins or pauses. A retries. Select returns to title after a run."
+  ],
+  "instructions": "Clear two cloud waves and the five-hit Thunderhead before time runs out. Keep hearts and seconds for bonus points.",
+  "version": "0.1.0",
+  "screenshots": [
+    "cabinet/screenshots/01.png",
+    "cabinet/screenshots/02.png",
+    "cabinet/screenshots/03.png",
+    "cabinet/screenshots/04.png",
+    "cabinet/screenshots/05.png"
+  ],
+  "repository": "https://github.com/chrisbremmer/stormchime",
+  "tags": [
+    "Game jam"
+  ],
+  "cover": "cabinet/cover.png"
+}
